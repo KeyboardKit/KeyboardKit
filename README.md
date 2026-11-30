@@ -22,6 +22,7 @@ KeyboardKit lets you create amazing [custom keyboard extensions][About] with a f
 KeyboardKit extends Apple's limited keyboard APIs with more capabilities. It can be extended with [KeyboardKit Pro][Pro], which unlocks localized keyboards, autocomplete, an emoji keyboard, AI support, themes, and much more.
 
 
+
 ## Installation
 
 KeyboardKit can be installed with the Swift Package Manager:
@@ -31,6 +32,13 @@ https://github.com/KeyboardKit/KeyboardKit.git
 ```
 
 Since KeyboardKit is a binary framework, it must only linked to the main app target. All other targets will be able to use it without linking.
+
+
+
+## Android
+
+KeyboardKit is also available for [Android][Android].
+
 
 
 ## Getting Started
@@ -199,9 +207,9 @@ KeyboardKit is closed-source. See the [LICENSE][License] file for more info.
 [Website]: https://keyboardkit.com
 [Bluesky]: https://bsky.app/profile/keyboardkit.bsky.social
 [Mastodon]: https://techhub.social/@keyboardkit
-[Sponsors]: https://github.com/sponsors/danielsaidi
 
 [About]: https://keyboardkit.com/about
+[Android]: https://github.com/keyboardkit/keyboardkit-android
 [KeyboardKit-App]: https://keyboardkit.com/app
 
 [Pro]: https://keyboardkit.com/pro
