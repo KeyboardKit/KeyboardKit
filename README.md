@@ -128,7 +128,7 @@ For more information, see the [getting started guide][Getting-Started] and [esse
 
 ## Features
 
-KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [110+ locales][Localization] and more powerful pro features:
+KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [110+ locales][Localization] and more powerful features:
 
 * 🌱 [Essentials][Essentials] - Essential utilities, models, services & views.
 * ⌨️ [Essentials - KeyboardView][Essentials-KeyboardView] - Render a native-looking, fully customizable keyboard.
