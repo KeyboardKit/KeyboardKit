@@ -178,15 +178,9 @@ The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and tr
 
 
 
-## Support This Project
-
-KeyboardKit is free to use, but you can support us by becoming a [GitHub Sponsor][Sponsors], upgrading to [KeyboardKit Pro][Pro] or [get in touch][Email] for freelance work, paid support etc.
-
-
-
 ## Contact
 
-Feel free to reach out if you have questions or if you want to contribute in any way:
+Feel free to reach out if you have questions, and follow our blog and social media accounts for the latest news:
 
 * Website: [keyboardkit.com][Website]
 * E-mail: [info@keyboardkit.com][Email]
