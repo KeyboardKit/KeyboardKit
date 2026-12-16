@@ -36,14 +36,14 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/LicenseKit/LicenseKit.git",
-            .upToNextMajor(from: "2.4.1")
+            .upToNextMajor(from: "2.4.3")
         )
     ],
     targets: [
         .binaryTarget(
             name: "KeyboardKit",
-            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.3.2/KeyboardKit.zip",
-            checksum: "031eb7de7082d393035c10192f4bfbbeae64a0b691e5e6e2846f2c8ffd92e73e"
+            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.3.3/KeyboardKit.zip",
+            checksum: "76debd0bbfa97fcb62e43a81f8761440390a2748c728d5ae08dee7900c8d66f9"
         ),
         .target(
             name: "KeyboardKitDependencies",

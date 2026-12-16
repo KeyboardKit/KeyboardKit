@@ -1,13 +1,13 @@
 {
-  "originHash" : "260c166ec7389791d81de3cc087d0c88ee69d9ddc4e5afbdeaf443cccda1a34c",
+  "originHash" : "3fe5b1b2aaeb4a998287da86b16c53ca392073835fb3169334448891e2739b5b",
   "pins" : [
     {
       "identity" : "licensekit",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/LicenseKit/LicenseKit.git",
       "state" : {
-        "revision" : "349c84703dbd1ea3529aa56c77af0c9eb52e5b89",
-        "version" : "2.4.1"
+        "revision" : "c98c94113eb32403769de5c5e0481edb9d290371",
+        "version" : "2.4.3"
       }
     }
   ],

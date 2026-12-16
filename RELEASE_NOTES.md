@@ -12,6 +12,20 @@ This document covers the current major version. See older versions for older rel
 
 
 
+## 11.4
+
+### 💡 Autocomplete
+
+* The `Langlot` autocomplete engine now supports 20+ languages.
+
+
+
+## 11.3.3
+
+This patch adjusts some licenses and bumps the license engine.
+
+
+
 ## 11.3.2
 
 This patch adds a missing bottom edge padding when a theme is enabled on certain devices.
