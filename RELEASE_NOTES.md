@@ -14,9 +14,63 @@ This document covers the current major version. See older versions for older rel
 
 ## 11.4
 
+### 🌱 Essentials
+
+* `KeyboardView` no longer redraws the entire keyboard as often, which makes typing more responsive.
+* `KeyboardView` now extends the additional tap area of predicted keys in every different direction.
+* `KeyboardView` now handles the additional tap area of predicted keys with the regular key gestures.
+* `KeyboardView` now shows presses and callouts of predicted keys when the additional tap area is pressed.
+* `KeyboardSettings` has a new `.spacebarLongPressDelay` setting that sets the delay for its long press action.
+* `KeyboardSettings` `.spacebarLongPressDelay` overrides the `.longPressDelay` gesture configuration for space.
+* `KeyboardSettingsScreen` has a new long press delay stepper in its spacebar section, after the action picker.
+
+### ♿️ Accessibility
+
+* `KeyboardAccessibilitySettings` has a new `.isHighContrastEnabled` setting that increases the theme contrast.
+* `KeyboardAccessibilitySettingsScreen` has a new "long press" section with action callout and spacebar delays.
+* `KeyboardAccessibilitySettingsScreen` has a new "Increase Contrast" toggle for the new high contrast setting.
+* `KeyboardTheme` now increases its contrast when the system's "Increase Contrast" or the new setting is enabled.
+* `KeyboardPreview` now shows an increased contrast when the system's "Increase Contrast" or the new setting is enabled.
+
+### 📱 App
+
+* `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
+* `KeyboardAppHomeScreenVisibility` now has new, nested types for each section.
+* `KeyboardAppHomeScreenVisibility` has deprecated its `Bool`-based parameters.
+
 ### 💡 Autocomplete
 
-* The `Langlot` autocomplete engine now supports 20+ languages.
+* `AutocompleteContext` no longer publishes changes when updating with an unchanged result.
+* `KeyboardKitAutocompletePlugin`'s `Langlot` autocomplete engine now supports 20+ languages.
+* `AutocompleteSettings` `.isNextWordPredictionEnabled` now disables local, on-device next word prediction.
+
+### 💬 Callouts
+
+* `KeyboardCalloutContext` no longer publishes changes when dragging on a key that has no secondary actions.
+* `KeyboardCalloutSettings` has a new `.actionCalloutDelay` setting that sets the delay for the action callout.
+* `KeyboardCalloutSettings` has a new `.isActionCalloutEnabled` setting that can be used to disable the callout.
+* `KeyboardCalloutSettings` `.actionCalloutDelay` overrides the `.longPressDelay` gesture configuration for most keys.
+* `KeyboardCalloutSettingsScreen` is a new settings screen that can be used to manage input and action callout settings.
+
+### 👈 Feedback
+
+* `KeyboardHapticFeedbackEngine` now prepares a feedback again when it's triggered, to reduce the next feedback latency.
+
+### 🎨 Themes
+
+* `KeyboardTheme` has a new `.playful` theme collection that merges `.candyShop` and `.neon`.
+* `KeyboardTheme` has a new `.physical` theme collection that mimics classic hardware keyboards.
+* `KeyboardTheme` has deprecated the `.candyShop` and `.neon` themes, which now create `.playful`.
+* `KeyboardTheme` can now define a background image for each button type, with new background params.
+* `Keyboard.BackgroundStyle` has a new `texture` that repeats a small image to fill the background view.
+* `Keyboard.ButtonStyle` now applies `background` and `pressedOverlayColor` when it extends another style.
+
+### 🐛 Bug Fixes
+
+* `Keyboard.Background` no longer draws images outside of its bounds.
+* `KeyboardPreviewRenderer` no longer renders the wrong theme when the app is in the background.
+* `KeyboardView` no longer inserts text in the wrong order when the first pressed key is released last.
+* `StandardAutocompleteService` no longer crashes in `FoundationModels` when local next word predictions overlap.
 
 
 

@@ -42,8 +42,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KeyboardKit",
-            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.3.3/KeyboardKit.zip",
-            checksum: "76debd0bbfa97fcb62e43a81f8761440390a2748c728d5ae08dee7900c8d66f9"
+            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.4.0/KeyboardKit-b1.zip",
+            checksum: "006eb0f931dd346e4673aaefd7f2e713e8bcad79c16d341277fb0977c5b5b0f5"
         ),
         .target(
             name: "KeyboardKitDependencies",
@@ -55,8 +55,8 @@ let package = Package(
         
         .binaryTarget(
             name: "KeyboardKitAutocompletePlugin",
-            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.2.1/KeyboardKitAutocompletePlugin.zip",
-            checksum: "593ffc5df7fef1cf67be7d7a52baa2c95d0abf404e01abf10fc4bcaf0ed7d62c"
+            url: "https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download/11.4.0/KeyboardKitAutocompletePlugin-b1.zip",
+            checksum: "939c8b13095e81ccd6cc4ac713e1309459c17205ff5efc6a7b8f5c7390dd5c9c"
         ),
         .binaryTarget(
             name: "KeyboardKitDictationPlugin",
